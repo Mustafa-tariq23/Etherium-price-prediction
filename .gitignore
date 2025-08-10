@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+*.pdb
+*.log
+*.sqlite3
+*.db
+*.h5
+*.keras
+*.joblib
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# Data
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.hdf5
+*.h5
+*.npz
+*.npy
+
+# Model files
+*.ckpt
+*.pb
+*.tflite
+*.pt
+*.pth
+*.onnx
+
+# Others
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Ignore data folder if needed
+# data/
